@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lịch hẹn - NhaThongMinh">
+    <title>Lịch hẹn - NhaThongMinh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dashboard-page">
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo"><span class="logo-icon"><i class="fas fa-home"></i></span><span class="logo-text">NhaThongMinh</span></a>
+            <button class="sidebar-toggle" id="sidebarToggle"><i class="fas fa-chevron-left"></i></button>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-section">
+                <span class="nav-section-title">Menu chính</span>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="dashboard.html" class="nav-link"><span class="nav-icon"><i class="fas fa-chart-pie"></i></span><span class="nav-text">Tổng quan</span></a></li>
+                    <li class="nav-item"><a href="properties.html" class="nav-link"><span class="nav-icon"><i class="fas fa-building"></i></span><span class="nav-text">Bất động sản</span><span class="nav-badge">12</span></a></li>
+                    <li class="nav-item"><a href="posts.html" class="nav-link"><span class="nav-icon"><i class="fas fa-file-alt"></i></span><span class="nav-text">Tin đăng</span></a></li>
+                    <li class="nav-item"><a href="favorites.html" class="nav-link"><span class="nav-icon"><i class="fas fa-heart"></i></span><span class="nav-text">Yêu thích</span></a></li>
+                    <li class="nav-item active"><a href="appointments.html" class="nav-link"><span class="nav-icon"><i class="fas fa-calendar-alt"></i></span><span class="nav-text">Lịch hẹn</span><span class="nav-badge warning">3</span></a></li>
+                </ul>
+            </div>
+            <div class="nav-section">
+                <span class="nav-section-title">Giao dịch</span>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="payments.html" class="nav-link"><span class="nav-icon"><i class="fas fa-wallet"></i></span><span class="nav-text">Thanh toán</span></a></li>
+                    <li class="nav-item"><a href="contracts.html" class="nav-link"><span class="nav-icon"><i class="fas fa-file-contract"></i></span><span class="nav-text">Hợp đồng</span></a></li>
+                    <li class="nav-item"><a href="vouchers.html" class="nav-link"><span class="nav-icon"><i class="fas fa-ticket-alt"></i></span><span class="nav-text">Voucher</span><span class="nav-badge success">5</span></a></li>
+                </ul>
+            </div>
+            <div class="nav-section">
+                <span class="nav-section-title">Hỗ trợ</span>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="messages.html" class="nav-link"><span class="nav-icon"><i class="fas fa-comments"></i></span><span class="nav-text">Tin nhắn</span><span class="nav-badge">8</span></a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><span class="nav-icon"><i class="fas fa-question-circle"></i></span><span class="nav-text">Trợ giúp</span></a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="sidebar-footer">
+            <a href="settings.html" class="nav-link"><span class="nav-icon"><i class="fas fa-cog"></i></span><span class="nav-text">Cài đặt</span></a>
+            <a href="login.html" class="nav-link logout"><span class="nav-icon"><i class="fas fa-sign-out-alt"></i></span><span class="nav-text">Đăng xuất</span></a>
+        </div>
+    </aside>
+    <main class="main-content">
+        <header class="top-header">
+            <div class="header-left">
+                <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+                <div class="search-box"><span class="search-icon"><i class="fas fa-search"></i></span><input type="text" placeholder="Tìm kiếm..."></div>
+            </div>
+            <div class="header-right">
+                <button class="header-btn notification-btn"><span class="btn-icon"><i class="fas fa-bell"></i></span><span class="notification-dot"></span></button>
+                <div class="user-menu">
+                    <div class="user-avatar"><img src="https://ui-avatars.com/api/?name=Nguyen+Van&background=667eea&color=fff" alt="Avatar"></div>
+                    <div class="user-info"><span class="user-name">Nguyễn Văn A</span><span class="user-role">Premium Member</span></div>
+                    <span class="dropdown-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+            </div>
+        </header>
+        <div class="dashboard-content">
+            <section class="page-header">
+                <div class="page-title"><h1><i class="fas fa-calendar-alt"></i> Lịch hẹn</h1><p>Quản lý lịch hẹn xem nhà và gặp mặt</p></div>
+                <div class="page-actions"><button class="btn btn-primary"><i class="fas fa-plus"></i> Thêm lịch hẹn</button></div>
+            </section>
+            <div class="calendar-layout">
+                <section class="calendar-sidebar card">
+                    <div class="mini-calendar">
+                        <div class="calendar-header-nav">
+                            <button class="cal-nav-btn"><i class="fas fa-chevron-left"></i></button>
+                            <span class="cal-month">Tháng 1, 2026</span>
+                            <button class="cal-nav-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <div class="calendar-weekdays">
+                            <span>CN</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span>
+                        </div>
+                        <div class="calendar-days">
+                            <span class="other-month">29</span><span class="other-month">30</span><span class="other-month">31</span>
+                            <span>1</span><span>2</span><span>3</span><span>4</span>
+                            <span>5</span><span class="has-event">6</span><span>7</span><span class="has-event">8</span><span class="today">9</span><span class="has-event">10</span><span>11</span>
+                            <span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span>
+                            <span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span>
+                            <span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span class="other-month">1</span>
+                        </div>
+                    </div>
+                    <div class="upcoming-section">
+                        <h4>Sắp tới</h4>
+                        <div class="upcoming-list">
+                            <div class="upcoming-item"><div class="upcoming-dot blue"></div><div class="upcoming-info"><span class="upcoming-title">Xem căn hộ Vinhomes</span><span class="upcoming-time">Hôm nay, 10:00</span></div></div>
+                            <div class="upcoming-item"><div class="upcoming-dot green"></div><div class="upcoming-info"><span class="upcoming-title">Ký hợp đồng</span><span class="upcoming-time">08/01, 14:00</span></div></div>
+                            <div class="upcoming-item"><div class="upcoming-dot purple"></div><div class="upcoming-info"><span class="upcoming-title">Tư vấn pháp lý</span><span class="upcoming-time">10/01, 09:00</span></div></div>
+                        </div>
+                    </div>
+                </section>
+                <section class="appointments-main card">
+                    <div class="card-header"><h3><i class="fas fa-list"></i> Lịch hẹn tuần này</h3></div>
+                    <div class="card-body">
+                        <div class="appointment-day">
+                            <div class="day-header"><span class="day-name">Thứ 5</span><span class="day-date">09/01</span><span class="day-badge today">Hôm nay</span></div>
+                            <div class="day-appointments">
+                                <div class="appointment-card blue">
+                                    <div class="apt-time"><i class="fas fa-clock"></i> 10:00 - 11:00</div>
+                                    <h4>Xem căn hộ Vinhomes Central Park</h4>
+                                    <p><i class="fas fa-user"></i> Trần Văn B</p>
+                                    <p><i class="fas fa-map-marker-alt"></i> Quận Bình Thạnh, TP.HCM</p>
+                                    <div class="apt-actions">
+                                        <button class="btn btn-sm btn-success"><i class="fas fa-check"></i> Xác nhận</button>
+                                        <button class="btn btn-sm btn-outline"><i class="fas fa-times"></i> Hủy</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="appointment-day">
+                            <div class="day-header"><span class="day-name">Thứ 6</span><span class="day-date">10/01</span></div>
+                            <div class="day-appointments">
+                                <div class="appointment-card green">
+                                    <div class="apt-time"><i class="fas fa-clock"></i> 14:00 - 15:30</div>
+                                    <h4>Ký hợp đồng nhà phố Thảo Điền</h4>
+                                    <p><i class="fas fa-building"></i> Công ty ABC Real Estate</p>
+                                    <p><i class="fas fa-map-marker-alt"></i> Quận 2, TP.HCM</p>
+                                    <div class="apt-actions">
+                                        <button class="btn btn-sm btn-success"><i class="fas fa-check"></i> Xác nhận</button>
+                                        <button class="btn btn-sm btn-outline"><i class="fas fa-times"></i> Hủy</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="appointment-day">
+                            <div class="day-header"><span class="day-name">Thứ 7</span><span class="day-date">11/01</span></div>
+                            <div class="day-appointments">
+                                <div class="appointment-card purple">
+                                    <div class="apt-time"><i class="fas fa-clock"></i> 09:00 - 10:00</div>
+                                    <h4>Tư vấn pháp lý bất động sản</h4>
+                                    <p><i class="fas fa-user-tie"></i> Luật sư Hoàng Văn C</p>
+                                    <p><i class="fas fa-video"></i> Họp online qua Zoom</p>
+                                    <div class="apt-actions">
+                                        <button class="btn btn-sm btn-success"><i class="fas fa-check"></i> Xác nhận</button>
+                                        <button class="btn btn-sm btn-outline"><i class="fas fa-times"></i> Hủy</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <script src="dashboard.js"></script>
+</body>
+</html>

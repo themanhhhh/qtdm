@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dashboard - NhaThongMinh | Quản lý bất động sản thông minh">
+    <title>Dashboard - NhaThongMinh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="dashboard-page">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-home"></i></span>
+                <span class="logo-text">NhaThongMinh</span>
+            </a>
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+        </div>
+
+        <nav class="sidebar-nav">
+            <div class="nav-section">
+                <span class="nav-section-title">Menu chính</span>
+                <ul class="nav-menu">
+                    <li class="nav-item active">
+                        <a href="dashboard.html" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-chart-pie"></i></span>
+                            <span class="nav-text">Tổng quan</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="properties.html" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-building"></i></span>
+                            <span class="nav-text">Bất động sản</span>
+                            <span class="nav-badge">12</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="posts.html" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-file-alt"></i></span>
+                            <span class="nav-text">Tin đăng</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="favorites.html" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-heart"></i></span>
+                            <span class="nav-text">Yêu thích</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="appointments.html" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-calendar-alt"></i></span>
+                            <span class="nav-text">Lịch hẹn</span>
+                            <span class="nav-badge warning">3</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <span class="nav-section-title">Giao dịch</span>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="payments.html" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-wallet"></i></span>
+                            <span class="nav-text">Thanh toán</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contracts.html" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-file-contract"></i></span>
+                            <span class="nav-text">Hợp đồng</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="vouchers.html" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-ticket-alt"></i></span>
+                            <span class="nav-text">Voucher</span>
+                            <span class="nav-badge success">5</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <span class="nav-section-title">Hỗ trợ</span>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="messages.html" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-comments"></i></span>
+                            <span class="nav-text">Tin nhắn</span>
+                            <span class="nav-badge">8</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-question-circle"></i></span>
+                            <span class="nav-text">Trợ giúp</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="settings.html" class="nav-link">
+                <span class="nav-icon"><i class="fas fa-cog"></i></span>
+                <span class="nav-text">Cài đặt</span>
+            </a>
+            <a href="login.html" class="nav-link logout">
+                <span class="nav-icon"><i class="fas fa-sign-out-alt"></i></span>
+                <span class="nav-text">Đăng xuất</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Top Header -->
+        <header class="top-header">
+            <div class="header-left">
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="search-box">
+                    <span class="search-icon"><i class="fas fa-search"></i></span>
+                    <input type="text" placeholder="Tìm kiếm bất động sản, địa chỉ...">
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="header-btn notification-btn">
+                    <span class="btn-icon"><i class="fas fa-bell"></i></span>
+                    <span class="notification-dot"></span>
+                </button>
+                <div class="user-menu">
+                    <div class="user-avatar">
+                        <img src="https://ui-avatars.com/api/?name=Nguyen+Van&background=667eea&color=fff" alt="Avatar">
+                    </div>
+                    <div class="user-info">
+                        <span class="user-name">Nguyễn Văn A</span>
+                        <span class="user-role">Premium Member</span>
+                    </div>
+                    <span class="dropdown-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Content -->
+        <div class="dashboard-content">
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <div class="welcome-text">
+                    <h1>Chào buổi sáng, Nguyễn Văn A! <i class="fas fa-hand-wave"></i></h1>
+                    <p>Đây là tổng quan hoạt động tài khoản của bạn hôm nay.</p>
+                </div>
+                <div class="welcome-actions">
+                    <button class="btn btn-primary">
+                        <i class="fas fa-plus"></i> Đăng tin mới
+                    </button>
+                </div>
+            </section>
+
+            <!-- Stats Grid -->
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">12</span>
+                        <span class="stat-label">Bất động sản</span>
+                    </div>
+                    <div class="stat-trend up">
+                        <span><i class="fas fa-arrow-up"></i> 8%</span>
+                        <span class="trend-period">vs tháng trước</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">2,847</span>
+                        <span class="stat-label">Lượt xem</span>
+                    </div>
+                    <div class="stat-trend up">
+                        <span><i class="fas fa-arrow-up"></i> 23%</span>
+                        <span class="trend-period">vs tháng trước</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">156</span>
+                        <span class="stat-label">Yêu thích</span>
+                    </div>
+                    <div class="stat-trend up">
+                        <span><i class="fas fa-arrow-up"></i> 12%</span>
+                        <span class="trend-period">vs tháng trước</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon orange">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="stat-info">
+                        <span class="stat-value">32</span>
+                        <span class="stat-label">Liên hệ</span>
+                    </div>
+                    <div class="stat-trend down">
+                        <span><i class="fas fa-arrow-down"></i> 5%</span>
+                        <span class="trend-period">vs tháng trước</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Grid -->
+            <div class="dashboard-grid">
+                <!-- Chart Section -->
+                <section class="chart-section card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-chart-line"></i> Thống kê lượt xem</h3>
+                        <div class="card-actions">
+                            <select class="chart-filter">
+                                <option value="7d">7 ngày</option>
+                                <option value="30d" selected>30 ngày</option>
+                                <option value="90d">90 ngày</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="chart-container">
+                            <div class="chart-placeholder">
+                                <div class="chart-bars">
+                                    <div class="chart-bar" style="--height: 40%"><span>T2</span></div>
+                                    <div class="chart-bar" style="--height: 65%"><span>T3</span></div>
+                                    <div class="chart-bar" style="--height: 45%"><span>T4</span></div>
+                                    <div class="chart-bar" style="--height: 80%"><span>T5</span></div>
+                                    <div class="chart-bar" style="--height: 55%"><span>T6</span></div>
+                                    <div class="chart-bar" style="--height: 90%"><span>T7</span></div>
+                                    <div class="chart-bar" style="--height: 70%"><span>CN</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recent Properties -->
+                <section class="properties-section card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-home"></i> Bất động sản mới nhất</h3>
+                        <a href="#" class="view-all">Xem tất cả <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card-body">
+                        <div class="property-list">
+                            <div class="property-item">
+                                <div class="property-thumb">
+                                    <div class="thumb-placeholder"><i class="fas fa-building"></i></div>
+                                    <span class="property-status verified"><i class="fas fa-check"></i> Xác thực</span>
+                                </div>
+                                <div class="property-details">
+                                    <h4>Căn hộ Vinhomes Central Park</h4>
+                                    <p class="property-address"><i class="fas fa-map-marker-alt"></i> Quận Bình Thạnh,
+                                        TP.HCM</p>
+                                    <div class="property-meta">
+                                        <span><i class="fas fa-bed"></i> 3 PN</span>
+                                        <span><i class="fas fa-vector-square"></i> 85m²</span>
+                                    </div>
+                                </div>
+                                <div class="property-price">
+                                    <span class="price-value">4.5 tỷ</span>
+                                    <span class="price-views"><i class="fas fa-eye"></i> 234 lượt xem</span>
+                                </div>
+                            </div>
+                            <div class="property-item">
+                                <div class="property-thumb">
+                                    <div class="thumb-placeholder"><i class="fas fa-home"></i></div>
+                                    <span class="property-status pending"><i class="fas fa-clock"></i> Chờ duyệt</span>
+                                </div>
+                                <div class="property-details">
+                                    <h4>Nhà phố Thảo Điền</h4>
+                                    <p class="property-address"><i class="fas fa-map-marker-alt"></i> Quận 2, TP.HCM</p>
+                                    <div class="property-meta">
+                                        <span><i class="fas fa-bed"></i> 4 PN</span>
+                                        <span><i class="fas fa-vector-square"></i> 120m²</span>
+                                    </div>
+                                </div>
+                                <div class="property-price">
+                                    <span class="price-value">12.8 tỷ</span>
+                                    <span class="price-views"><i class="fas fa-eye"></i> 156 lượt xem</span>
+                                </div>
+                            </div>
+                            <div class="property-item">
+                                <div class="property-thumb">
+                                    <div class="thumb-placeholder"><i class="fas fa-landmark"></i></div>
+                                    <span class="property-status verified"><i class="fas fa-check"></i> Xác thực</span>
+                                </div>
+                                <div class="property-details">
+                                    <h4>Biệt thự Phú Mỹ Hưng</h4>
+                                    <p class="property-address"><i class="fas fa-map-marker-alt"></i> Quận 7, TP.HCM</p>
+                                    <div class="property-meta">
+                                        <span><i class="fas fa-bed"></i> 5 PN</span>
+                                        <span><i class="fas fa-vector-square"></i> 250m²</span>
+                                    </div>
+                                </div>
+                                <div class="property-price">
+                                    <span class="price-value">25 tỷ</span>
+                                    <span class="price-views"><i class="fas fa-eye"></i> 89 lượt xem</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recent Activities -->
+                <section class="activities-section card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-history"></i> Hoạt động gần đây</h3>
+                        <a href="#" class="view-all">Xem tất cả <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card-body">
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon blue"><i class="fas fa-comment"></i></div>
+                                <div class="activity-content">
+                                    <p><strong>Trần Văn B</strong> đã gửi tin nhắn về căn hộ Vinhomes</p>
+                                    <span class="activity-time">5 phút trước</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon green"><i class="fas fa-check"></i></div>
+                                <div class="activity-content">
+                                    <p>Tin đăng <strong>"Căn hộ Sunrise City"</strong> đã được duyệt</p>
+                                    <span class="activity-time">1 giờ trước</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon purple"><i class="fas fa-heart"></i></div>
+                                <div class="activity-content">
+                                    <p><strong>Lê Thị C</strong> đã thêm bất động sản vào yêu thích</p>
+                                    <span class="activity-time">2 giờ trước</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon orange"><i class="fas fa-calendar-check"></i></div>
+                                <div class="activity-content">
+                                    <p>Lịch hẹn xem nhà với <strong>Phạm Văn D</strong> vào ngày mai</p>
+                                    <span class="activity-time">3 giờ trước</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon blue"><i class="fas fa-eye"></i></div>
+                                <div class="activity-content">
+                                    <p>Tin đăng của bạn đạt <strong>500 lượt xem</strong></p>
+                                    <span class="activity-time">5 giờ trước</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Upcoming Appointments -->
+                <section class="appointments-section card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-calendar-alt"></i> Lịch hẹn sắp tới</h3>
+                        <a href="#" class="view-all">Xem tất cả <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card-body">
+                        <div class="appointment-list">
+                            <div class="appointment-item">
+                                <div class="appointment-date">
+                                    <span class="date-day">06</span>
+                                    <span class="date-month">Th1</span>
+                                </div>
+                                <div class="appointment-info">
+                                    <h4>Xem căn hộ Vinhomes</h4>
+                                    <p>Với: Trần Văn B</p>
+                                    <span class="appointment-time"><i class="fas fa-clock"></i> 10:00 - 11:00</span>
+                                </div>
+                                <div class="appointment-actions">
+                                    <button class="btn-icon-small confirm"><i class="fas fa-check"></i></button>
+                                    <button class="btn-icon-small cancel"><i class="fas fa-times"></i></button>
+                                </div>
+                            </div>
+                            <div class="appointment-item">
+                                <div class="appointment-date">
+                                    <span class="date-day">08</span>
+                                    <span class="date-month">Th1</span>
+                                </div>
+                                <div class="appointment-info">
+                                    <h4>Ký hợp đồng nhà phố</h4>
+                                    <p>Với: Công ty ABC</p>
+                                    <span class="appointment-time"><i class="fas fa-clock"></i> 14:00 - 15:30</span>
+                                </div>
+                                <div class="appointment-actions">
+                                    <button class="btn-icon-small confirm"><i class="fas fa-check"></i></button>
+                                    <button class="btn-icon-small cancel"><i class="fas fa-times"></i></button>
+                                </div>
+                            </div>
+                            <div class="appointment-item">
+                                <div class="appointment-date">
+                                    <span class="date-day">10</span>
+                                    <span class="date-month">Th1</span>
+                                </div>
+                                <div class="appointment-info">
+                                    <h4>Tư vấn pháp lý</h4>
+                                    <p>Với: Luật sư Hoàng</p>
+                                    <span class="appointment-time"><i class="fas fa-clock"></i> 09:00 - 10:00</span>
+                                </div>
+                                <div class="appointment-actions">
+                                    <button class="btn-icon-small confirm"><i class="fas fa-check"></i></button>
+                                    <button class="btn-icon-small cancel"><i class="fas fa-times"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Mobile Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

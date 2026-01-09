@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tin nhắn - NhaThongMinh">
+    <title>Tin nhắn - NhaThongMinh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dashboard-page">
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo"><span class="logo-icon"><i class="fas fa-home"></i></span><span class="logo-text">NhaThongMinh</span></a>
+            <button class="sidebar-toggle" id="sidebarToggle"><i class="fas fa-chevron-left"></i></button>
+        </div>
+        <nav class="sidebar-nav">
+            <div class="nav-section">
+                <span class="nav-section-title">Menu chính</span>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="dashboard.html" class="nav-link"><span class="nav-icon"><i class="fas fa-chart-pie"></i></span><span class="nav-text">Tổng quan</span></a></li>
+                    <li class="nav-item"><a href="properties.html" class="nav-link"><span class="nav-icon"><i class="fas fa-building"></i></span><span class="nav-text">Bất động sản</span><span class="nav-badge">12</span></a></li>
+                    <li class="nav-item"><a href="posts.html" class="nav-link"><span class="nav-icon"><i class="fas fa-file-alt"></i></span><span class="nav-text">Tin đăng</span></a></li>
+                    <li class="nav-item"><a href="favorites.html" class="nav-link"><span class="nav-icon"><i class="fas fa-heart"></i></span><span class="nav-text">Yêu thích</span></a></li>
+                    <li class="nav-item"><a href="appointments.html" class="nav-link"><span class="nav-icon"><i class="fas fa-calendar-alt"></i></span><span class="nav-text">Lịch hẹn</span><span class="nav-badge warning">3</span></a></li>
+                </ul>
+            </div>
+            <div class="nav-section">
+                <span class="nav-section-title">Giao dịch</span>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="payments.html" class="nav-link"><span class="nav-icon"><i class="fas fa-wallet"></i></span><span class="nav-text">Thanh toán</span></a></li>
+                    <li class="nav-item"><a href="contracts.html" class="nav-link"><span class="nav-icon"><i class="fas fa-file-contract"></i></span><span class="nav-text">Hợp đồng</span></a></li>
+                    <li class="nav-item"><a href="vouchers.html" class="nav-link"><span class="nav-icon"><i class="fas fa-ticket-alt"></i></span><span class="nav-text">Voucher</span><span class="nav-badge success">5</span></a></li>
+                </ul>
+            </div>
+            <div class="nav-section">
+                <span class="nav-section-title">Hỗ trợ</span>
+                <ul class="nav-menu">
+                    <li class="nav-item active"><a href="messages.html" class="nav-link"><span class="nav-icon"><i class="fas fa-comments"></i></span><span class="nav-text">Tin nhắn</span><span class="nav-badge">8</span></a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><span class="nav-icon"><i class="fas fa-question-circle"></i></span><span class="nav-text">Trợ giúp</span></a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="sidebar-footer">
+            <a href="settings.html" class="nav-link"><span class="nav-icon"><i class="fas fa-cog"></i></span><span class="nav-text">Cài đặt</span></a>
+            <a href="login.html" class="nav-link logout"><span class="nav-icon"><i class="fas fa-sign-out-alt"></i></span><span class="nav-text">Đăng xuất</span></a>
+        </div>
+    </aside>
+    <main class="main-content">
+        <header class="top-header">
+            <div class="header-left">
+                <button class="mobile-menu-btn" id="mobileMenuBtn"><span></span><span></span><span></span></button>
+                <div class="search-box"><span class="search-icon"><i class="fas fa-search"></i></span><input type="text" placeholder="Tìm kiếm tin nhắn..."></div>
+            </div>
+            <div class="header-right">
+                <button class="header-btn notification-btn"><span class="btn-icon"><i class="fas fa-bell"></i></span><span class="notification-dot"></span></button>
+                <div class="user-menu">
+                    <div class="user-avatar"><img src="https://ui-avatars.com/api/?name=Nguyen+Van&background=667eea&color=fff" alt="Avatar"></div>
+                    <div class="user-info"><span class="user-name">Nguyễn Văn A</span><span class="user-role">Premium Member</span></div>
+                    <span class="dropdown-icon"><i class="fas fa-chevron-down"></i></span>
+                </div>
+            </div>
+        </header>
+        <div class="messages-container">
+            <aside class="conversations-list">
+                <div class="conversations-header"><h3>Tin nhắn</h3><button class="btn-icon"><i class="fas fa-edit"></i></button></div>
+                <div class="conversations-search"><input type="text" placeholder="Tìm kiếm..."></div>
+                <div class="conversations">
+                    <div class="conversation-item active">
+                        <div class="conv-avatar"><img src="https://ui-avatars.com/api/?name=Tran+Van&background=22c55e&color=fff" alt="Avatar"></div>
+                        <div class="conv-info"><div class="conv-header"><span class="conv-name">Trần Văn B</span><span class="conv-time">5 phút</span></div><p class="conv-preview">Cho tôi hỏi căn hộ còn không ạ?</p></div>
+                        <span class="conv-unread">2</span>
+                    </div>
+                    <div class="conversation-item">
+                        <div class="conv-avatar"><img src="https://ui-avatars.com/api/?name=Le+Thi&background=8b5cf6&color=fff" alt="Avatar"></div>
+                        <div class="conv-info"><div class="conv-header"><span class="conv-name">Lê Thị C</span><span class="conv-time">1 giờ</span></div><p class="conv-preview">Cảm ơn bạn đã tư vấn!</p></div>
+                    </div>
+                    <div class="conversation-item">
+                        <div class="conv-avatar"><img src="https://ui-avatars.com/api/?name=Pham+Van&background=f59e0b&color=fff" alt="Avatar"></div>
+                        <div class="conv-info"><div class="conv-header"><span class="conv-name">Phạm Văn D</span><span class="conv-time">2 giờ</span></div><p class="conv-preview">OK, tôi sẽ đến xem vào thứ 7</p></div>
+                        <span class="conv-unread">1</span>
+                    </div>
+                    <div class="conversation-item">
+                        <div class="conv-avatar"><img src="https://ui-avatars.com/api/?name=Hoang+Van&background=3b82f6&color=fff" alt="Avatar"></div>
+                        <div class="conv-info"><div class="conv-header"><span class="conv-name">Hoàng Văn E</span><span class="conv-time">Hôm qua</span></div><p class="conv-preview">Giá có thương lượng không ạ?</p></div>
+                    </div>
+                    <div class="conversation-item">
+                        <div class="conv-avatar"><img src="https://ui-avatars.com/api/?name=Nguyen+Thi&background=ef4444&color=fff" alt="Avatar"></div>
+                        <div class="conv-info"><div class="conv-header"><span class="conv-name">Nguyễn Thị F</span><span class="conv-time">2 ngày</span></div><p class="conv-preview">Tôi quan tâm đến biệt thự ở Q7</p></div>
+                    </div>
+                </div>
+            </aside>
+            <section class="chat-area">
+                <div class="chat-header">
+                    <div class="chat-user"><div class="chat-avatar"><img src="https://ui-avatars.com/api/?name=Tran+Van&background=22c55e&color=fff" alt="Avatar"></div><div class="chat-user-info"><span class="chat-user-name">Trần Văn B</span><span class="chat-user-status online"><i class="fas fa-circle"></i> Đang hoạt động</span></div></div>
+                    <div class="chat-actions"><button class="btn-icon"><i class="fas fa-phone"></i></button><button class="btn-icon"><i class="fas fa-video"></i></button><button class="btn-icon"><i class="fas fa-ellipsis-v"></i></button></div>
+                </div>
+                <div class="chat-messages">
+                    <div class="message received"><div class="message-content"><p>Xin chào, tôi thấy tin đăng căn hộ Vinhomes của bạn</p><span class="message-time">10:30</span></div></div>
+                    <div class="message sent"><div class="message-content"><p>Chào bạn! Cảm ơn bạn đã quan tâm đến căn hộ ạ</p><span class="message-time">10:32</span></div></div>
+                    <div class="message received"><div class="message-content"><p>Căn hộ này view sông phải không ạ? Tầng bao nhiêu vậy bạn?</p><span class="message-time">10:33</span></div></div>
+                    <div class="message sent"><div class="message-content"><p>Đúng rồi bạn, căn tầng 25 view trực diện sông Sài Gòn rất đẹp ạ. Bạn có muốn đặt lịch xem không?</p><span class="message-time">10:35</span></div></div>
+                    <div class="message received"><div class="message-content"><p>Cho tôi hỏi căn hộ còn không ạ?</p><span class="message-time">14:05</span></div></div>
+                </div>
+                <div class="chat-input">
+                    <button class="btn-icon"><i class="fas fa-plus"></i></button>
+                    <input type="text" placeholder="Nhập tin nhắn...">
+                    <button class="btn-icon"><i class="fas fa-smile"></i></button>
+                    <button class="btn btn-primary"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </section>
+            <aside class="contact-info">
+                <div class="contact-header"><div class="contact-avatar"><img src="https://ui-avatars.com/api/?name=Tran+Van&background=22c55e&color=fff" alt="Avatar"></div><h3>Trần Văn B</h3><p class="contact-phone"><i class="fas fa-phone"></i> 0912 345 678</p></div>
+                <div class="contact-property"><h4>Quan tâm đến</h4><div class="property-mini"><div class="property-mini-img"><i class="fas fa-building"></i></div><div class="property-mini-info"><span>Căn hộ Vinhomes Central Park</span><span class="property-mini-price">4.5 tỷ</span></div></div></div>
+                <div class="contact-actions"><button class="btn btn-outline btn-block"><i class="fas fa-calendar"></i> Đặt lịch xem nhà</button><button class="btn btn-outline btn-block"><i class="fas fa-user"></i> Xem hồ sơ</button></div>
+            </aside>
+        </div>
+    </main>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <script src="dashboard.js"></script>
+    <script>
+        document.querySelectorAll('.conversation-item').forEach(item => {
+            item.addEventListener('click', function() {
+                document.querySelectorAll('.conversation-item').forEach(i => i.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
