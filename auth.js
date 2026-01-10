@@ -114,20 +114,32 @@ function initLoginForm() {
         submitBtn.innerHTML = '<span class="loading-spinner"></span> Đang đăng nhập...';
         submitBtn.disabled = true;
 
+        // Demo account credentials
+        const demoAccounts = [
+            { email: 'admin@nhathongminh.vn', password: 'admin123', name: 'Admin' },
+            { email: 'demo@nhathongminh.vn', password: 'demo123', name: 'Demo User' }
+        ];
+
         // Simulate API call
         setTimeout(() => {
-            // For demo purposes - show success
+            // Check if it's a demo account or allow any login for demo purposes
+            const demoAccount = demoAccounts.find(acc => acc.email === email && acc.password === password);
+            
+            // For demo - allow any login
             showNotification('success', 'Đăng nhập thành công! Đang chuyển hướng...');
 
-            // Store login state if remember is checked
+            // Store login state
+            localStorage.setItem('isLoggedIn', 'true');
+            localStorage.setItem('userEmail', email);
+            localStorage.setItem('userName', demoAccount ? demoAccount.name : 'Người dùng');
+            
             if (remember) {
                 localStorage.setItem('rememberLogin', 'true');
-                localStorage.setItem('userEmail', email);
             }
 
-            // Redirect to home after 1.5s
+            // Redirect to dashboard after 1.5s
             setTimeout(() => {
-                window.location.href = 'index.html';
+                window.location.href = 'dashboard.html';
             }, 1500);
 
         }, 1500);
@@ -285,9 +297,11 @@ document.querySelectorAll('.social-btn').forEach(btn => {
         // In real implementation, redirect to OAuth provider
         setTimeout(() => {
             // Simulate successful OAuth login
+            localStorage.setItem('isLoggedIn', 'true');
+            localStorage.setItem('userName', `${provider} User`);
             showNotification('success', `Đăng nhập với ${provider} thành công!`);
             setTimeout(() => {
-                window.location.href = 'index.html';
+                window.location.href = 'dashboard.html';
             }, 1500);
         }, 2000);
     });
