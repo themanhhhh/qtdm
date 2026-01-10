@@ -11,8 +11,639 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <span class="logo-text">NhaThongMinh</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">Tính năng</a></li>
+                <li><a href="#verification">Kiểm duyệt</a></li>
+                <li><a href="#partners">Đối tác</a></li>
+                <li><a href="#pricing">Bảng giá</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-ghost">Đăng nhập</a>
+                <a href="register.html" class="btn btn-primary">Đăng ký miễn phí</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon"><i class="fas fa-check"></i></span>
+                    <span>Kiểm duyệt 2 lớp - Tin 100% xác thực</span>
+                </div>
+                <h1 class="hero-title">
+                    Tìm kiếm <span class="gradient-text">căn hộ mơ ước</span><br>
+                    chưa bao giờ dễ dàng đến thế
+                </h1>
+                <p class="hero-subtitle">
+                    Nền tảng bất động sản thông minh với công nghệ xác thực GPS,
+                    hỗ trợ nội thất trọn gói và tư vấn pháp lý chuyên nghiệp cho người trẻ Hà Nội.
+                </p>
+                <div class="hero-cta">
+                    <a href="#" class="btn btn-primary btn-lg">
+                        <span>Khám phá ngay</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn btn-outline btn-lg">
+                        <i class="fas fa-play"></i>
+                        <span>Xem video giới thiệu</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Căn hộ đã xác thực</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Đối tác uy tín</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Khách hàng hài lòng</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card main-card">
+                    <div class="property-image">
+                        <img src="images/pic1.jfif" alt="Căn hộ cao cấp Vinhomes Smart City">
+                        <div class="property-badge verified"><i class="fas fa-check"></i> Đã xác thực GPS</div>
+                    </div>
+                    <div class="property-info">
+                        <h3>Căn hộ cao cấp Vinhomes</h3>
+                        <p class="property-location"> Vinhomes Smart City, Nam Từ Liêm</p>
+                        <div class="property-details">
+                            <span> 2 PN</span>
+                            <span> 65m²</span>
+                            <span> Tầng 15</span>
+                        </div>
+                        <div class="property-price">
+                            <span class="price">3.2 tỷ</span>
+                            <span class="price-note">Đã bao gồm nội thất</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M0 120L60 110C120 100 240 80 360 70C480 60 600 60 720 65C840 70 960 80 1080 85C1200 90 1320 90 1380 90L1440 90V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z"
+                    fill="white" />
+            </svg>
+        </div>
+    </section>
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Tính năng nổi bật</span>
+                <h2 class="section-title">Trải nghiệm mua nhà <span class="gradient-text">thông minh</span></h2>
+                <p class="section-subtitle">Chúng tôi mang đến giải pháp toàn diện cho người trẻ Hà Nội tìm kiếm căn hộ
+                    mơ ước</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Kiểm duyệt 2 lớp</h3>
+                    <p>Xác thực giấy tờ qua cổng quy hoạch + Video GPS thực tế, đảm bảo 100% thông tin chính xác</p>
+                    <a href="#verification" class="feature-link">Tìm hiểu thêm <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <h3>Nội thất trọn gói</h3>
+                    <p>Liên kết với Flexfit, V-Home, Art Home cung cấp giải pháp nội thất với ưu đãi lên đến 5%</p>
+                    <a href="#partners" class="feature-link">Xem đối tác <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <h3>Hỗ trợ pháp lý</h3>
+                    <p>Hợp tác với các công ty luật uy tín: Minh Khuê, Dương Gia và các VPCC hàng đầu</p>
+                    <a href="#partners" class="feature-link">Xem chi tiết <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <h3>Chatbot thông minh</h3>
+                    <p>Hỗ trợ 24/7, cập nhật giá thị trường real-time và tư vấn theo nhu cầu cá nhân</p>
+                    <a href="#contact" class="feature-link">Trải nghiệm <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <h3>Voucher & Ưu đãi</h3>
+                    <p>Deal độc quyền từ chủ đầu tư: 2-3% nội thất lẻ, 5% trọn gói, 0.5-1% BĐS</p>
+                    <a href="#pricing" class="feature-link">Xem ưu đãi <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <h3>Phân tích thị trường</h3>
+                    <p>Thuật toán AI phân tích xu hướng từ Facebook, TikTok để gợi ý căn hộ phù hợp nhất</p>
+                    <a href="#" class="feature-link">Khám phá <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Verification Section -->
+    <section class="verification" id="verification">
+        <div class="container">
+            <div class="verification-content">
+                <div class="verification-text">
+                    <span class="section-badge">Cam kết chất lượng</span>
+                    <h2 class="section-title">Quy trình kiểm duyệt <span class="gradient-text">2 lớp</span> độc quyền
+                    </h2>
+                    <p class="section-subtitle">Chúng tôi cam kết mỗi tin đăng đều được xác thực kỹ lưỡng, giúp bạn yên
+                        tâm giao dịch</p>
+
+                    <div class="verification-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Xác thực giấy tờ online</h4>
+                                <p>Kiểm tra thông tin quy hoạch, sổ đỏ, giấy phép xây dựng qua các cổng thông tin chính
+                                    thống</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Video GPS thực tế</h4>
+                                <p>Yêu cầu chủ nhà cung cấp video quay thực tế có định vị GPS, đảm bảo đúng vị trí và
+                                    hiện trạng</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="verification-benefits">
+                        <div class="benefit">
+                            <span class="benefit-icon"><i class="fas fa-check"></i></span>
+                            <span>Loại bỏ tin ảo, lừa đảo</span>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-icon"><i class="fas fa-check"></i></span>
+                            <span>Giá cả minh bạch</span>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-icon"><i class="fas fa-check"></i></span>
+                            <span>Tiết kiệm thời gian</span>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-icon"><i class="fas fa-check"></i></span>
+                            <span>An tâm giao dịch</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="verification-visual">
+                    <div class="verification-card">
+                        <div class="card-header">
+                            <span class="status verified"><i class="fas fa-check"></i> Đã xác thực</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="check-item">
+                                <span class="check-icon complete"><i class="fas fa-check"></i></span>
+                                <span>Sổ đỏ/Sổ hồng</span>
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon complete"><i class="fas fa-check"></i></span>
+                                <span>Thông tin quy hoạch</span>
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon complete"><i class="fas fa-check"></i></span>
+                                <span>Giấy phép xây dựng</span>
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon complete"><i class="fas fa-check"></i></span>
+                                <span>Video GPS xác thực</span>
+                            </div>
+                            <div class="check-item">
+                                <span class="check-icon complete"><i class="fas fa-check"></i></span>
+                                <span>Xác minh chủ sở hữu</span>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <span>Cập nhật: Hôm nay</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners" id="partners">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Đối tác tin cậy</span>
+                <h2 class="section-title">Hệ sinh thái đối tác <span class="gradient-text">hàng đầu</span></h2>
+                <p class="section-subtitle">Liên kết với các thương hiệu uy tín trong ngành BĐS, nội thất và pháp lý</p>
+            </div>
+
+            <div class="partners-categories">
+                <div class="partner-category">
+                    <h3 class="category-title">
+                        <span class="category-icon"><i class="fas fa-building"></i></span>
+                        Chủ đầu tư BĐS
+                    </h3>
+                    <div class="partner-logos">
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Vingroup</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">MIK Group</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Sunshine</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Masterise</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Capital House</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="partner-category">
+                    <h3 class="category-title">
+                        <span class="category-icon"><i class="fas fa-couch"></i></span>
+                        Nội thất trọn gói
+                    </h3>
+                    <div class="partner-logos">
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Flexfit</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">V-Home</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Art Home</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="partner-category">
+                    <h3 class="category-title">
+                        <span class="category-icon"><i class="fas fa-balance-scale"></i></span>
+                        Công ty luật & VPCC
+                    </h3>
+                    <div class="partner-logos">
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Minh Khuê</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Dương Gia</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Thái Hà</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">CC Hà Nội</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="partner-category">
+                    <h3 class="category-title">
+                        <span class="category-icon"><i class="fas fa-tools"></i></span>
+                        Thiết bị & Vật liệu
+                    </h3>
+                    <div class="partner-logos">
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Gỗ An Cường</span>
+                        </div>
+                        <div class="partner-logo">
+                            <span class="logo-placeholder">Vicostone</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="partner-cta">
+                <p>Bạn là doanh nghiệp muốn hợp tác?</p>
+                <a href="#contact" class="btn btn-primary">Trở thành đối tác</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Bảng giá dịch vụ</span>
+                <h2 class="section-title">Gói dịch vụ <span class="gradient-text">phù hợp</span> cho bạn</h2>
+                <p class="section-subtitle">Lựa chọn gói phù hợp với nhu cầu - Người mua hoàn toàn miễn phí!</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Người mua</h3>
+                        <div class="price">
+                            <span class="amount">Miễn phí</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check"><i class="fas fa-check"></i></span> Tìm kiếm căn hộ không giới hạn</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Xem tin đã kiểm duyệt</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Nhận voucher ưu đãi</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Tư vấn pháp lý cơ bản</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Chatbot hỗ trợ 24/7</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block">Bắt đầu ngay</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Phổ biến nhất</div>
+                    <div class="pricing-header">
+                        <h3>Membership</h3>
+                        <div class="price">
+                            <span class="amount">299K</span>
+                            <span class="period">/tháng</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check"><i class="fas fa-check"></i></span> Tất cả ưu đãi Free</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Đăng tin nổi bật</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Ưu tiên hiển thị</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Báo cáo thị trường</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Tư vấn viên riêng</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Voucher độc quyền</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block">Đăng ký ngay</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Đối tác B2B</h3>
+                        <div class="price">
+                            <span class="amount">Liên hệ</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check"><i class="fas fa-check"></i></span> Niêm yết sản phẩm</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Lead generation</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Hoa hồng cạnh tranh</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Dashboard quản lý</li>
+                        <li><span class="check"><i class="fas fa-check"></i></span> Account Manager</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline btn-block">Liên hệ ngay</a>
+                </div>
+            </div>
+
+            <div class="commission-info">
+                <h3>Cơ cấu hoa hồng minh bạch</h3>
+                <div class="commission-grid">
+                    <div class="commission-item">
+                        <span class="commission-rate">2-3%</span>
+                        <span class="commission-type">Nội thất lẻ</span>
+                    </div>
+                    <div class="commission-item">
+                        <span class="commission-rate">5%</span>
+                        <span class="commission-type">Nội thất trọn gói</span>
+                    </div>
+                    <div class="commission-item">
+                        <span class="commission-rate">0.5-1%</span>
+                        <span class="commission-type">Bất động sản</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Customer Section -->
+    <section class="customers" id="customers">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Khách hàng mục tiêu</span>
+                <h2 class="section-title">Được thiết kế cho <span class="gradient-text">người trẻ Hà Nội</span></h2>
+            </div>
+
+            <div class="customer-cards">
+                <div class="customer-card">
+                    <div class="customer-avatar"><i class="fas fa-user-tie"></i></div>
+                    <h3>Người độc thân</h3>
+                    <p>24-30 tuổi, thu nhập 20-30 triệu/tháng, công việc ổn định, tìm căn hộ studio hoặc 1PN</p>
+                    <div class="customer-needs">
+                        <span>Tiện đi lại</span>
+                        <span>Hiện đại</span>
+                        <span>An ninh</span>
+                    </div>
+                </div>
+                <div class="customer-card">
+                    <div class="customer-avatar"><i class="fas fa-user-friends"></i></div>
+                    <h3>Vợ chồng trẻ</h3>
+                    <p>Mới cưới, muốn có tổ ấm riêng, tìm căn hộ 2-3PN trong vành đai 2, tiệm cận trung tâm</p>
+                    <div class="customer-needs">
+                        <span>Gần trường học</span>
+                        <span>Tiện ích đầy đủ</span>
+                        <span>Giá hợp lý</span>
+                    </div>
+                </div>
+                <div class="customer-card">
+                    <div class="customer-avatar"><i class="fas fa-running"></i></div>
+                    <h3>Người yêu thể thao</h3>
+                    <p>Thích sống đơn giản, lành mạnh, tìm căn hộ gần công viên, gym, có không gian tập luyện</p>
+                    <div class="customer-needs">
+                        <span>Gần công viên</span>
+                        <span>Có gym</span>
+                        <span>View đẹp</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="customer-insight">
+                <div class="insight-icon"><i class="fas fa-lightbulb"></i></div>
+                <p><strong>Insight:</strong> Khách hàng của chúng tôi thường sử dụng MXH 30 phút - 1 tiếng/ngày, ít thời
+                    gian tìm hiểu thị trường BĐS. Vì vậy, chúng tôi tập trung vào trải nghiệm nhanh gọn, thông tin đã
+                    được xác thực.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-badge">Liên hệ</span>
+                    <h2 class="section-title">Sẵn sàng <span class="gradient-text">hỗ trợ</span> bạn</h2>
+                    <p>Đội ngũ tư vấn viên của chúng tôi luôn sẵn sàng hỗ trợ bạn tìm kiếm căn hộ mơ ước</p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <span class="method-icon"><i class="fas fa-phone"></i></span>
+                            <div>
+                                <strong>Hotline</strong>
+                                <p>1900 xxxx xx</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <span class="method-icon"><i class="fas fa-envelope"></i></span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>info@nhathongminh.vn</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <span class="method-icon"><i class="fas fa-comments"></i></span>
+                            <div>
+                                <strong>Zalo</strong>
+                                <p>0xxx xxx xxx</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <span class="method-icon"><i class="fas fa-map-marker-alt"></i></span>
+                            <div>
+                                <strong>Văn phòng</strong>
+                                <p>Hà Nội, Việt Nam</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i> Facebook</a>
+                        <a href="#" class="social-link"><i class="fab fa-tiktok"></i> TikTok</a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i> Threads</a>
+                        <a href="#" class="social-link"><i class="fas fa-comment-dots"></i> Zalo</a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Gửi yêu cầu tư vấn</h3>
+                        <div class="form-group">
+                            <label for="name">Họ và tên</label>
+                            <input type="text" id="name" name="name" placeholder="Nhập họ và tên" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Số điện thoại</label>
+                                <input type="tel" id="phone" name="phone" placeholder="0xxx xxx xxx" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="email@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Dịch vụ quan tâm</label>
+                            <select id="service" name="service">
+                                <option value="">Chọn dịch vụ</option>
+                                <option value="buy">Mua căn hộ</option>
+                                <option value="sell">Đăng tin bán/cho thuê</option>
+                                <option value="interior">Nội thất trọn gói</option>
+                                <option value="legal">Tư vấn pháp lý</option>
+                                <option value="partner">Hợp tác đối tác</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Ghi chú</label>
+                            <textarea id="message" name="message" rows="4"
+                                placeholder="Mô tả yêu cầu của bạn..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Gửi yêu cầu</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-text">NhaThongMinh</span>
+                    </a>
+                    <p>Nền tảng bất động sản thông minh với hệ thống kiểm duyệt 2 lớp, hỗ trợ nội thất và pháp lý chuyên
+                        nghiệp.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Sản phẩm</h4>
+                    <ul>
+                        <li><a href="#">Tìm căn hộ</a></li>
+                        <li><a href="#">Đăng tin</a></li>
+                        <li><a href="#">Nội thất</a></li>
+                        <li><a href="#">Pháp lý</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Công ty</h4>
+                    <ul>
+                        <li><a href="#">Về chúng tôi</a></li>
+                        <li><a href="#">Tuyển dụng</a></li>
+                        <li><a href="#">Đối tác</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Hỗ trợ</h4>
+                    <ul>
+                        <li><a href="#">Hướng dẫn</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Chính sách</a></li>
+                        <li><a href="#">Điều khoản</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NhaThongMinh. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget" id="chatbot">
+        <button class="chatbot-toggle" id="chatbotToggle">
+            <span class="chatbot-icon"><i class="fas fa-comments"></i></span>
+            <span class="chatbot-close"><i class="fas fa-times"></i></span>
+        </button>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-avatar"><i class="fas fa-robot"></i></div>
+                <div>
+                    <strong>NhaBot</strong>
+                    <span class="status online">Đang hoạt động</span>
+                </div>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot">
+                    <p>Xin chào! Tôi là NhaBot, trợ lý ảo của NhaThongMinh. Tôi có thể giúp gì cho bạn?</p>
+                </div>
+                <div class="quick-replies">
+                    <button class="quick-reply">Tìm căn hộ</button>
+                    <button class="quick-reply">Giá thị trường</button>
+                    <button class="quick-reply">Tư vấn pháp lý</button>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" placeholder="Nhập tin nhắn..." id="chatInput">
+                <button class="send-btn" id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
 
 <body>
     <!-- Navigation -->
